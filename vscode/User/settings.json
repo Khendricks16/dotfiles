@@ -6,7 +6,6 @@
     "editor.minimap.enabled": false,
 
     "window.menuBarVisibility": "compact",
-    "workbench.colorTheme": "Visual Studio Dark - C++",
 
     // ============================================
     //                 VIM Stuff
@@ -37,6 +36,7 @@
         // Quick Writes/Saves
         { "before": ["leader", "w"], "commands": [":w!"] },
         { "before": ["leader", "q"], "commands": [":q!"] },
+        { "before": ["leader", "Q"], "commands": ["workbench.action.closeOtherEditors"] },
         { "before": ["leader", "x"], "commands": [":x!"] },
         // Jump to the next or previous problems
         { "before": ["[", "d"], "commands": ["editor.action.marker.prev"] },
@@ -51,13 +51,11 @@
         { "before": ["leader", "o"], "commands": ["editor.action.revealDeclaration"] },
         // Quick paste from system clipboard
         { "before": ["leader", "p"], "commands" : ["editor.action.clipboardPasteAction"] },
+        // Quick format document
+        { "before": ["leader", "leader", "f"], "commands": ["editor.action.formatDocument"] },
         // Refocus screen after trying to navigate up and down quickly with '{' or '}'
         { "before": ["{"], "after" : ["{", "z", "z"] },
         { "before": ["}"], "after" : ["}", "z", "z"] },
-
-
-        // Quick jump to the header/implementation file (C/C++)
-        { "before": ["leader", "O"], "commands" : ["C_Cpp.SwitchHeaderSource"] }
     ],
 
     // ====== VISUAL MODE =========
