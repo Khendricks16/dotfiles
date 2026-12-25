@@ -65,4 +65,25 @@
         "command": "workbench.action.terminal.focusPrevious",
         "when": "terminalFocus"
     },
+    // =================================
+    // Makeup for limited vim
+    // =================================
+    {
+        // Make sure we can still move left a file, when a non-source code file is open
+        "key": "shift+h",
+        "command": "workbench.action.previousEditorInGroup",
+        "when": "!editorTextFocus && !inputFocus && !terminalFocus && !sideBarFocus && !panelFocus && !auxiliaryBarFocus && !notebookEditorFocused"
+    },
+    {
+        // Make sure we can still move right a file, when a non-source code file is open
+        "key": "shift+l",
+        "command": "workbench.action.nextEditorInGroup",
+        "when": "!editorTextFocus && !inputFocus && !terminalFocus && !sideBarFocus && !panelFocus && !auxiliaryBarFocus && !notebookEditorFocused"
+    },
+    {
+        // Make sure we can still close non-source code files
+        "key": "space q",
+        "command": "workbench.action.closeActiveEditor",
+        "when": "!editorTextFocus && !inputFocus && !terminalFocus && !sideBarFocus && !panelFocus && !auxiliaryBarFocus && !notebookEditorFocused"
+    }
 ]
